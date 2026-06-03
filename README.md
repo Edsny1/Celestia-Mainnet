@@ -1,7 +1,3 @@
-Here is the clean, professional, and well-structured English installation guide for a **Celestia Mainnet** node, integrated with **Cosmovisor** for your GitHub repository.
-
----
-
 # Celestia Mainnet Node Installation Guide (`celestia`)
 
 ## 📋 Hardware Requirements
